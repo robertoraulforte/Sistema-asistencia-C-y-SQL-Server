@@ -1,0 +1,16 @@
+{
+  "name": "C# + SQL Server DevContainer",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "api",
+  "workspaceFolder": "/app",
+  "forwardPorts": [5000, 1433],
+  "settings": {
+    "terminal.integrated.defaultProfile.linux": "bash"
+  },
+  "extensions": [
+    "ms-dotnettools.csharp",
+    "ms-mssql.mssql",
+    "ms-azuretools.vscode-docker"
+  ],
+  "postCreateCommand": "dotnet restore"
+}
